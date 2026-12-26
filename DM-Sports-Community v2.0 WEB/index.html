@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="neon" data-mode="dark" data-size="m">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DM - Sports Community v2.0</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="icon.png">
+</head>
+<body>
+<div id="offline">You are haven't WIFI/LAN</div>
+<div id="app"><div class="boot">DM Sports …</div></div>
+<div id="modalRoot"></div>
+<div id="toasts"></div>
+<div id="versionFlash" class="version-flash">v2.0</div>
+<div id="watermarkBadge" class="watermark-badge"></div>
+<a id="cornerLogo" class="corner-logo" href="https://github.com/Striker-DM-Sports/Striker-27" target="_blank" rel="noopener noreferrer" aria-label="Striker 27 auf GitHub öffnen"><img src="icon.png" alt=""></a>
+<!-- Klassische Scripts (Doppelklick/file:// kompatibel; ES-Module werden von Browsern bei file:// blockiert) -->
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/feedback.js"></script>
+<script src="js/watermark.js"></script>
+<script src="js/social.js"></script>
+<script>DM.start();</script>
+</body>
+</html>
